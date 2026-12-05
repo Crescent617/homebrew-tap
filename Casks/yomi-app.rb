@@ -1,6 +1,6 @@
 cask "yomi-app" do
-  version "0.13.0"
-  sha256 "4ce981aeee1ef04c6d0d5cbaa9662042ab426c3c3b57aefb20d0991ad4849222"
+  version "0.13.1"
+  sha256 "9e5a77d3279bfa7f81f85b18777561d36f78c260884751a7c1c38281e83a0882"
 
   url "https://github.com/Crescent617/yomi/releases/download/v#{version}/Yomi_#{version}_aarch64.dmg"
   name "Yomi"
