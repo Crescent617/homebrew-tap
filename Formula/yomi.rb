@@ -7,7 +7,7 @@ class Yomi < Formula
   on_macos do
     on_arm do
       url "https://github.com/Crescent617/yomi/releases/download/v0.13.42/yomi-0.13.42-aarch64-apple-darwin.tar.gz"
-      sha256 "6d39339bc6b5d30eaaea800607488968cd35c58bda212051b1b10eef5fd04d86"
+      sha256 "942d73190f03c083839aaf38a3bd72b59c11ad588fe7fa450786c2ac3c425d4e"
     end
   end
 
