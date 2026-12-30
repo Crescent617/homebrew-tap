@@ -1,13 +1,13 @@
 class Yomi < Formula
   desc "AI coding assistant CLI featuring async agent loop and TUI interface"
   homepage "https://github.com/Crescent617/yomi"
-  version "0.13.48"
+  version "0.13.49"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Crescent617/yomi/releases/download/v0.13.48/yomi-0.13.48-aarch64-apple-darwin.tar.gz"
-      sha256 "e86f8d86b7bd01b7c3264e2d47a14744d8887601f2ce6546dd88d7106f78468a"
+      url "https://github.com/Crescent617/yomi/releases/download/v0.13.49/yomi-0.13.49-aarch64-apple-darwin.tar.gz"
+      sha256 "49e296d1cf9929aa01fab6a1990a21cd06c9b9d4562949c7abc2270378e449d7"
     end
   end
 
